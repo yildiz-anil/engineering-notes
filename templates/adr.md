@@ -1,22 +1,22 @@
-# ADR-NNNN: <Kısa karar başlığı>
+# ADR-NNNN: <Short decision title>
 
-- **Durum:** Proposed | Accepted | Superseded by ADR-XXXX | Deprecated
-- **Tarih:** YYYY-MM-DD
-- **Karar vericiler:** Anıl
+- **Status:** Proposed | Accepted | Superseded by ADR-XXXX | Deprecated
+- **Date:** YYYY-MM-DD
+- **Deciders:** Anıl
 
-## Bağlam
-<!-- Hangi problem, hangi kısıtlar (regülasyon, ölçek, ekip, maliyet)? -->
+## Context
+<!-- What problem, which constraints (regulation, scale, team, cost)? -->
 
-## Karar
-<!-- Ne yapacağız? Tek paragraf, aktif cümle. -->
+## Decision
+<!-- What will we do? One paragraph, active voice. -->
 
-## Değerlendirilen seçenekler
-1. **Seçenek A**: artılar / eksiler
-2. **Seçenek B**: artılar / eksiler
+## Options considered
+1. **Option A**: pros / cons
+2. **Option B**: pros / cons
 
-## Sonuçlar
-- Olumlu:
-- Olumsuz / kabul edilen risk:
-- Takip edilecekler:
+## Consequences
+- Positive:
+- Negative / accepted risk:
+- Follow-ups:
 
 <!-- Format: Michael Nygard, "Documenting Architecture Decisions" (2011). -->

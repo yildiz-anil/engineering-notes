@@ -1,53 +1,53 @@
-# Genel çalışma planı (23 roadmap)
+# Overall study plan (23 roadmaps)
 
-> 2026-12-14 · Hedef: yurt dışında Senior/Staff Backend veya Architect rolü
+> Goal: a senior/staff backend or architect role abroad.
 
-23 roadmap 5 blokta ve 2 sürekli hatta toplanıyor. Toplam süre 24-34 hafta, orta senaryoda **29 hafta (14 Aralık 2026 – 4 Temmuz 2027)**.
-Bir konuyu hızlı mı geçeceğimize, derine mi ineceğimize o konu başlarken, tanı sınavından sonra birlikte karar veriyoruz. Süreler bu yüzden aralık olarak verildi.
+23 roadmap.sh roadmaps grouped into 5 blocks and 2 continuous tracks. Total: 24-34 weeks, **29 weeks in the middle scenario (14 Dec 2026 – 4 Jul 2027)**.
+Whether a topic gets a fast pass or a deep dive is decided at the start of that topic, after a diagnostic test. That is why durations are ranges.
 
-Sıra bağımlılığa göre kuruldu: Linux Docker'dan, SQL PostgreSQL'den, Java Spring Boot'tan, Docker Kubernetes'ten, Backend de System Design'dan önce geliyor.
+Order follows dependencies: Linux before Docker, SQL before PostgreSQL, Java before Spring Boot, Docker before Kubernetes, Backend before System Design.
 
-## Sürekli hatlar (tüm program)
+## Continuous tracks (whole program)
 
-- **Data Structures & Algorithms + LeetCode:** her gün 25 dk. DSA teorisi o haftanın pattern'iyle birlikte çalışılıyor. Cumartesi bir problem süreli, sesli ve İngilizce. Hedef ~150 problem.
-- **Code Review:** 1. haftadan itibaren kendi PR'larına checklist ile review. Roadmap'in kendisi Blok 4'te tamamlanıyor.
-- **Claude Code:** 1. haftadan itibaren günlük araç olarak kullanılıyor. Roadmap'in kendisi Blok 5'te çalışılıyor.
-- **Mülakat hatları:** system design (Blok 2'den itibaren haftada 1), behavioral STAR hikayesi (haftada 1), İngilizce not ve 5 dakikalık sesli anlatım (haftada 1).
+- **Data Structures & Algorithms + LeetCode:** 25 min every day. DSA theory is studied with that week's pattern. Every Saturday one problem timed, out loud, in English. Target: ~150 problems.
+- **Code Review:** from week 1, every PR of mine gets a checklist review. The roadmap itself is completed in Block 4.
+- **Claude Code:** used daily as a tool from week 1. The roadmap itself is studied in Block 5.
+- **Interview tracks:** system design (weekly from Block 2), one behavioral STAR story per week, one English note and one 5-minute spoken explanation per week.
 
-## Bloklar
+## Blocks
 
-| Blok | Tarih (orta senaryo) | Roadmap | Sıra ve paralellik | Tahmini süre |
+| Block | Dates (middle scenario) | Roadmap | Order and parallelism | Estimate |
 | --- | --- | --- | --- | --- |
-| 1 · Temel | 14 Ara – 17 Oca | Git and GitHub | İlk konu | 0,5–1 hf |
-| | | Linux | Git'ten sonra; son haftası container primitives ile Docker'a köprü | 1–2 hf |
-| | | Computer Science | Linux'tan sonra, yalnızca çekirdek (veri temsili, concurrency, networking). Geri kalanı ilgili konuyla birlikte çalışılıyor | 2 hf + dağıtık |
-| 2 · Backend çekirdeği | 18 Oca – 14 Mar | Java (+ JVM) | SQL ile paralel | 1–2 hf |
-| | | SQL | Java ile paralel | 0,5–1 hf |
-| | | PostgreSQL | SQL'den sonra; son haftası Redis ile paralel | 2–3 hf |
-| | | Redis | PostgreSQL ile paralel | 1–1,5 hf |
-| | | Spring Boot | Java'dan sonra, API Design ile paralel | 1–2 hf |
-| | | API Design | Spring Boot ile paralel | 1–2 hf |
-| | | Backend | Blok boyunca kontrol listesi; son hafta boşluk kapatma | 0,5 hf |
-| 3 · Altyapı | 15 Mar – 18 Nis | Docker | Blok başında | 1–1,5 hf |
-| | | Kubernetes | Docker'dan sonra | 2–3 hf |
-| | | Cyber Security | Blok boyunca Docker ve K8s ile paralel (API, container ve cluster güvenliği) | ~2 hf eşdeğeri |
-| 4 · Mimari | 19 Nis – 30 May | Software Design and Architecture | Blok başında | 1–2 hf |
-| | | System Design | Blok 2'den beri haftalık; burada yoğunlaşıyor | 3–4 hf |
-| | | Software Architect | System Design ile paralel, büyük kısmı kontrol listesi | 1–2 hf |
-| | | Code Review | Sürekli hattın teorik tamamlanması | 0,5–1 hf |
-| 5 · AI | 31 May – 4 Tem | Prompt & Context Engineering | Blok başında | 1 hf |
-| | | AI Engineer | Prompt'tan sonra | 1,5–2 hf |
-| | | AI Agents | AI Engineer'dan sonra, Claude Code ile paralel | 1,5–2 hf |
-| | | Claude Code | AI Agents ile paralel | 1 hf |
-| Sürekli | 14 Ara – 4 Tem | Data Structures & Algorithms | Her gün, LeetCode ile birlikte | Günde 25 dk |
-| | | LeetCode | Her gün; Cumartesi süreli | ~150 problem |
+| 1 · Foundations | 14 Dec – 17 Jan | Git and GitHub | First topic | 0.5–1 wk |
+| | | Linux | After Git; last week bridges to Docker via container primitives | 1–2 wk |
+| | | Computer Science | After Linux, core only (data representation, concurrency, networking). The rest is learned with the related topic | 2 wk + spread |
+| 2 · Backend core | 18 Jan – 14 Mar | Java (+ JVM) | In parallel with SQL | 1–2 wk |
+| | | SQL | In parallel with Java | 0.5–1 wk |
+| | | PostgreSQL | After SQL; last week in parallel with Redis | 2–3 wk |
+| | | Redis | In parallel with PostgreSQL | 1–1.5 wk |
+| | | Spring Boot | After Java, in parallel with API Design | 1–2 wk |
+| | | API Design | In parallel with Spring Boot | 1–2 wk |
+| | | Backend | Checklist across the block; gap-filling in the last week | 0.5 wk |
+| 3 · Infrastructure | 15 Mar – 18 Apr | Docker | Start of block | 1–1.5 wk |
+| | | Kubernetes | After Docker | 2–3 wk |
+| | | Cyber Security | Across the block, alongside Docker and K8s (API, container and cluster security) | ~2 wk equivalent |
+| 4 · Architecture | 19 Apr – 30 May | Software Design and Architecture | Start of block | 1–2 wk |
+| | | System Design | Weekly since Block 2; focus here | 3–4 wk |
+| | | Software Architect | In parallel with System Design, mostly a checklist | 1–2 wk |
+| | | Code Review | Theory to complete the continuous track | 0.5–1 wk |
+| 5 · AI | 31 May – 4 Jul | Prompt & Context Engineering | Start of block | 1 wk |
+| | | AI Engineer | After Prompt & Context Engineering | 1.5–2 wk |
+| | | AI Agents | After AI Engineer, in parallel with Claude Code | 1.5–2 wk |
+| | | Claude Code | In parallel with AI Agents | 1 wk |
+| Continuous | 14 Dec – 4 Jul | Data Structures & Algorithms | Daily, together with LeetCode | 25 min/day |
+| | | LeetCode | Daily; timed on Saturdays | ~150 problems |
 
-## Wallet projesi bloklara göre
+## Wallet project by block
 
-Blok 1: repo, ADR'ler, NFR, CI (kod yok) · Blok 2: Spring Boot API, PostgreSQL ledger, idempotency, Redis · Blok 3: Docker, K8s deploy, güvenlik sertleştirme · Blok 4: servislere bölme, outbox/saga, design doc · Blok 5: AI agent.
+Block 1: repo, ADRs, NFRs, CI (no code) · Block 2: Spring Boot API, PostgreSQL ledger, idempotency, Redis · Block 3: Docker, K8s deployment, security hardening · Block 4: split into services, outbox/saga, design doc · Block 5: AI agent.
 
-## Kapılar ve kariyer adımları
+## Gates and career steps
 
-- Her blok sonunda o bloğun konularından 60 dakikalık İngilizce mock interview.
-- Blok 3: İngilizce CV, LinkedIn, hedef şirket listesi. Blok 4'ten itibaren başvurular.
-- Her blok başında takvim, test-out sonuçlarına göre yeniden kalibre ediliyor.
+- Each block ends with a 60-minute mock interview in English on that block's topics.
+- Block 3: English CV, LinkedIn, target company list. Applications start in Block 4.
+- The schedule is recalibrated at the start of each block based on diagnostic results.
