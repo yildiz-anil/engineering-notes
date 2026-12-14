@@ -3,7 +3,7 @@
 Deep-dive study notes, labs and decisions, following roadmap.sh from the fundamentals up.
 Goal: senior/staff backend or architect role abroad. Notes are written in English on purpose.
 
-## Phases (compressed program, ~29 weeks)
+## Phases (compressed program, ~29 weeks; full plan: [ROADMAP.md](ROADMAP.md))
 
 | Phase | Dates | Scope | Status |
 | --- | --- | --- | --- |
