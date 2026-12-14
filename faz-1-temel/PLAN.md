@@ -1,7 +1,7 @@
 # Phase 1 · Foundations: weekly plan
 
 5 weeks, 14 Dec 2026 – 17 Jan 2027. 1-2 h/day: first 25 min LeetCode (`leetcode-java`), the rest on the main track.
-Detailed plan (sources, questions): Claude Docs, "Faz 1 — Temel: Haftalık Çalışma Planı".
+Overall plan: [../ROADMAP.md](../ROADMAP.md).
 
 Weekly rhythm: Mon diagnostic test · Tue-Wed primary sources · Thu-Fri lab + commit · Sat English note + timed LeetCode · Sun STAR story.
 
