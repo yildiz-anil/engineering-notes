@@ -1,33 +1,44 @@
 # engineering-notes
 
-roadmap.sh üzerinden temelden derinlemesine çalışma notlarım, lab'lar ve kararlar.
+Deep-dive study notes, labs and decisions, following roadmap.sh from the fundamentals up.
+Goal: senior/staff backend or architect role abroad. Notes are written in English on purpose.
 
-## Fazlar
+## Phases (compressed program, ~29 weeks)
 
-| Faz | Kapsam | Durum |
-| --- | --- | --- |
-| 1 · Temel | Git & GitHub, Linux, Computer Science | Devam ediyor (14 Ara 2026 – 14 Şub 2027) |
-| 2 · Backend çekirdeği | Java, SQL, PostgreSQL, Spring Boot, API Design, Redis, Backend | Bekliyor |
-| 3 · Altyapı | Docker, Kubernetes, Cyber Security | Bekliyor |
-| 4 · Mimari | Software Design & Architecture, System Design, Software Architect, Code Review | Bekliyor |
-| 5 · AI | Prompt & Context Engineering, AI Engineer, AI Agents, Claude Code | Bekliyor |
+| Phase | Dates | Scope | Status |
+| --- | --- | --- | --- |
+| 1 · Foundations | 14 Dec 2026 – 17 Jan 2027 | Git, Linux + container primitives, CS core (data representation, concurrency, networking) | In progress |
+| 2 · Backend core | 18 Jan – 14 Mar | Java + JVM internals, SQL + PostgreSQL internals, Spring Boot, API Design, Redis (+ Backend checklist) | Planned |
+| 3 · Infrastructure | 15 Mar – 18 Apr | Docker + Kubernetes, Cyber Security | Planned |
+| 4 · Architecture | 19 Apr – 30 May | System Design, Software Design & Architecture (+ Architect, Code Review checklists) | Planned |
+| 5 · AI | 31 May – 4 Jul | Prompt & Context Engineering, AI Engineer, AI Agents, Claude Code | Planned |
 
-## Çalışma döngüsü (her konu)
+Every phase ends with a gate: a 60-minute mock interview in English.
 
-1. Birincil kaynak: RFC, man page, resmi doküman, kitap.
-2. Mülakat seviyesinde kontrol soruları ve trade-off tartışması.
-3. Lab / portfolyo projesine uygulama, commit.
-4. Bir sayfalık not: [templates/weekly-note.md](templates/weekly-note.md).
+## Parallel interview tracks
 
-## Yapı
+- **Coding:** daily 25 min in [`leetcode-java`](../leetcode-java), one timed problem out loud every Saturday.
+- **System design:** one design per week from Phase 2 → [`interview/system-design`](interview/system-design).
+- **Behavioral:** one STAR story per week → [`interview/behavioral`](interview/behavioral).
+- **English:** weekly notes in English, one 5-minute spoken explanation per week.
+
+## Study loop (per topic)
+
+0. Diagnostic test (10-15 hard questions). Pass ≥80% → skim and only fill gaps.
+1. Primary sources: RFCs, man pages, official docs, books.
+2. Interview-level questions and trade-off discussion.
+3. Apply it: lab or the wallet project, commit.
+4. One-page note: [templates/weekly-note.md](templates/weekly-note.md).
+
+## Layout
 
 ```
-faz-1-temel/
-  PLAN.md               # haftalık plan
-  h1-git-internals/     # her hafta: README.md (not) + sorular.md
-labs/                   # çalıştırılabilir egzersizler (git, linux, cs)
-runbooks/               # operasyonel notlar (ör. jvm-high-cpu.md)
-templates/              # not ve ADR şablonları
+faz-1-temel/PLAN.md         weekly plan of the current phase
+faz-1-temel/h1-git/         per week: README.md (note) + questions.md
+labs/                       runnable exercises (git, linux, cs)
+runbooks/                   operational notes
+interview/                  behavioral (STAR) and system-design write-ups
+templates/                  note, question, ADR, STAR templates
 ```
 
-İlgili repo'lar: `leetcode-java` (günlük DSA), `wallet-service` (portfolyo projesi).
+Related repos: `leetcode-java` (daily DSA), `wallet-service` (portfolio project).

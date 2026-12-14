@@ -1,5 +1,7 @@
-# Kontrol soruları: H?
+# Questions: H?
 
-| # | Soru | Kaynağa bakmadan cevaplayabildim mi? | Not |
+Diagnostic score (Monday): __ / __
+
+| # | Question | Answered without sources? | Notes |
 | --- | --- | --- | --- |
 | 1 |  | ☐ |  |

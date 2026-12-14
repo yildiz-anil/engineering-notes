@@ -1,23 +1,23 @@
-# <Not başlığı>
+# <Note title>
 
-> Hafta: H? · Tarih: YYYY-MM-DD · Kaynaklar: <birincil kaynaklar, bölüm numaralarıyla>
+> Week: H? · Date: YYYY-MM-DD · Sources: <primary sources, with chapter numbers>
 
-## Ne?
-<!-- Kavramı 3-5 cümlede, kendi kelimelerinle. -->
+## What?
+<!-- The concept in 3-5 sentences, in your own words. -->
 
-## Neden?
-<!-- Hangi problemi çözüyor? Olmasaydı ne olurdu? -->
+## Why?
+<!-- What problem does it solve? What would break without it? -->
 
-## Nasıl çalışır?
-<!-- Mekanizma. Gerekirse küçük bir diyagram veya komut çıktısı. -->
+## How does it work?
+<!-- The mechanism. A small diagram or command output if useful. -->
 
-## Trade-off'lar
-| Seçenek | Artı | Eksi | Ne zaman |
+## Trade-offs
+| Option | Pros | Cons | When |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Kararım
-<!-- Bir payment/wallet sisteminde ben ne seçerdim ve neden? -->
+## My decision
+<!-- In a payment/wallet system, what would I choose and why? -->
 
-## Açık sorular
+## Open questions
 - [ ]
