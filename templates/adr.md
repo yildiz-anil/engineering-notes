@@ -2,7 +2,7 @@
 
 - **Status:** Proposed | Accepted | Superseded by ADR-XXXX | Deprecated
 - **Date:** YYYY-MM-DD
-- **Deciders:** Anıl
+- **Deciders:** Anil
 
 ## Context
 <!-- What problem, which constraints (regulation, scale, team, cost)? -->

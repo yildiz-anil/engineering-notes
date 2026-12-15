@@ -1,6 +1,6 @@
 # <Note title>
 
-> Week: H? · Date: YYYY-MM-DD · Sources: <primary sources, with chapter numbers>
+> Week: W? · Date: YYYY-MM-DD · Sources: <primary sources, with chapter numbers>
 
 ## What?
 <!-- The concept in 3-5 sentences, in your own words. -->

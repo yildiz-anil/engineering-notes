@@ -1,4 +1,4 @@
-# Questions: H1 · Git
+# Questions: W1 · Git
 
 Diagnostic score (Monday): __ / __
 

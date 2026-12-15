@@ -33,12 +33,13 @@ Every phase ends with a gate: a 60-minute mock interview in English.
 ## Layout
 
 ```
-faz-1-temel/PLAN.md         weekly plan of the current phase
-faz-1-temel/h1-git/         per week: README.md (note) + questions.md
-labs/                       runnable exercises (git, linux, cs)
-runbooks/                   operational notes
-interview/                  behavioral (STAR) and system-design write-ups
-templates/                  note, question, ADR, STAR templates
+phase-1-foundations/PLAN.md     weekly plan of the current phase
+phase-1-foundations/w1-git/     per week: README.md (note) + questions.md
+phase-2-backend/ … phase-5-ai/  later phases
+labs/                           runnable exercises (git, linux, cs)
+runbooks/                       operational notes
+interview/                      behavioral (STAR) and system-design write-ups
+templates/                      note, question, ADR, STAR templates
 ```
 
 Related repos: `leetcode-java` (daily DSA), `wallet-service` (portfolio project).

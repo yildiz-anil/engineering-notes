@@ -1,6 +1,6 @@
 # Git is a content-addressable key-value store
 
-> Week: H1 · Date: 2026-12-20 · Sources: Pro Git ch. 10, ch. 3 and 7 (selected); man gitrepository-layout, git-rebase, git-bisect
+> Week: W1 · Date: 2026-12-20 · Sources: Pro Git ch. 10, ch. 3 and 7 (selected); man gitrepository-layout, git-rebase, git-bisect
 
 ## What?
 
