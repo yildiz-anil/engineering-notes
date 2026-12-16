@@ -3,7 +3,7 @@
 Deep-dive study notes, labs and decisions, following roadmap.sh from the fundamentals up.
 Goal: senior/staff backend or architect role abroad. Notes are written in English on purpose.
 
-## Phases (compressed program, ~29 weeks; full plan: [ROADMAP.md](ROADMAP.md))
+## Phases (compressed program, ~30 weeks; full plan: [ROADMAP.md](ROADMAP.md))
 
 | Phase | Dates | Scope | Status |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Every phase ends with a gate: a 60-minute mock interview in English.
 - **System design:** one design per week from Phase 2 → [`interview/system-design`](interview/system-design).
 - **Behavioral:** one STAR story per week → [`interview/behavioral`](interview/behavioral).
 - **English:** weekly notes in English, one 5-minute spoken explanation per week.
+- **Payments domain:** one session per week from 4 Jan 2027 (card ecosystem, ISO 8583, ledger, ISO 20022/SEPA, PSD2/PSD3, PCI DSS, EU regulation, payment system design) → [ROADMAP.md](ROADMAP.md#payments-domain-track-added-2026-12-16).
 
 ## Study loop (per topic)
 
