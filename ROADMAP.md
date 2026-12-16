@@ -2,7 +2,7 @@
 
 > Goal: a senior/staff backend or architect role abroad.
 
-23 roadmap.sh roadmaps grouped into 5 blocks and 2 continuous tracks. Total: 24-34 weeks, **29 weeks in the middle scenario (14 Dec 2026 – 4 Jul 2027)**.
+23 roadmap.sh roadmaps grouped into 5 blocks, continuous tracks and a payments domain track. Total: 25-36 weeks, **~30 weeks in the middle scenario (14 Dec 2026 – mid-July 2027)**.
 Whether a topic gets a fast pass or a deep dive is decided at the start of that topic, after a diagnostic test. That is why durations are ranges.
 
 Order follows dependencies: Linux before Docker, SQL before PostgreSQL, Java before Spring Boot, Docker before Kubernetes, Backend before System Design.
@@ -41,6 +41,25 @@ Order follows dependencies: Linux before Docker, SQL before PostgreSQL, Java bef
 | | | Claude Code | In parallel with AI Agents | 1 wk |
 | Continuous | 14 Dec – 4 Jul | Data Structures & Algorithms | Daily, together with LeetCode | 25 min/day |
 | | | LeetCode | Daily; timed on Saturdays | ~150 problems |
+
+## Payments domain track (added 2026-12-16)
+
+Continuous track, one session per week (~60-75 min), starting 2027-01-04. Each module starts with diagnostic questions; topics I already know from work are fast-tracked.
+
+| # | Module | When | Primary sources | wallet-service link |
+| --- | --- | --- | --- | --- |
+| D1 | Card ecosystem: 4-party model, issuer/acquirer/scheme, authorization, clearing, settlement, interchange, chargebacks | End of Block 1 | Visa/Mastercard public rules, *Payments Systems in the U.S.* (Benson) | Domain glossary + scope ADR |
+| D2 | ISO 8583: MTI, bitmap, data elements, 0100/0200/0400/0800, EMV field 55 | Block 2 (with Java) | ISO 8583 spec summaries, jPOS docs | Small Java parser/builder with tests |
+| D3 | Ledger: double-entry, balance invariants, reconciliation, idempotency, FX and rounding | Block 2 (with PostgreSQL) | *Accounting for Developers* (Modern Treasury), Stripe idempotency docs | PostgreSQL ledger schema + reconciliation job |
+| D4 | ISO 20022 and account-to-account: pain/pacs/camt, SEPA SCT, SCT Inst, SDD, SWIFT MT to MX | Block 2 (with API Design) | EPC rulebooks, ISO 20022 catalogue | pain.001 to pacs.008 mapping |
+| D5 | PSD2 / PSD3 + PSR: AISP/PISP, SCA and exemptions, Berlin Group NextGenPSD2 | End of Block 2 | Directive 2015/2366, RTS 2018/389 | Consent + SCA flow endpoint |
+| D6 | PCI DSS v4, tokenization, HSM/PIN block, 3-D Secure 2, EMV | Block 3 (with Security) | PCI DSS v4.0.1, EMVCo 3DS spec | PAN tokenization, PCI scope ADR |
+| D7 | EU regulation: Instant Payments Regulation, DORA, GDPR, AMLR, eIDAS 2, IFR, EMI/PI licensing, MiCA overview | Blocks 3-4 | EUR-Lex texts, EBA guidelines | Compliance ADRs, audit log, retention |
+| D8 | Payment system design: switch/gateway, fraud and risk, payouts, multi-currency, batch vs real-time settlement | Block 4 (with System Design) | Stripe/Adyen engineering blogs, DDIA | Service split, outbox/saga payment flow |
+| D9 | AI in payments: fraud detection, dispute triage | Block 5 | - | AI dispute triage agent |
+
+Each module ends with a short English "explain it to an interviewer" note.
+Impact: overall end date moves ~1-2 weeks (mid-July 2027).
 
 ## Wallet project by block
 
