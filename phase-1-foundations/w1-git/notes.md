@@ -55,7 +55,7 @@ git branch -d <branch>                # delete merged local branch
 **Golden rule:** never rebase commits that others already pulled.
 
 ### My decision
-If I'm working on my feature branch alone, I rebase it onto main for the sake of a clean, linear history. If I share the branch with colleagues, I use merge instead, because rebase rewrites commit hashes and needs a force push, which can overwrite their commits and break their local history. To integrate into shared branches like main or uat, I always go through a PR with a merge. My rule: never rewrite commits that someone else has already pulled
+Merge and rebase both solve the problem of combining diverged branches. With merge, commit hashes stay the same and a new merge commit with two parents is created; this can make the history noisy. With rebase, my commits are replayed on top of the target branch with new hashes, so the history is linear and clean. But rebasing a shared branch rewrites history that others have already pulled. So I use rebase on my personal branches for clarity, and merge on shared branches for safety.
 
 ## 4. Recovery card
 
